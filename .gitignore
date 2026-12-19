@@ -1,0 +1,12 @@
+.DS_Store
+result
+result-*
+build/
+dist/
+*.a
+*.so
+*.dylib
+*.dll
+*.lib
+*.def
+*.xcframework/
